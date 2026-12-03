@@ -138,3 +138,7 @@ crashlytics-build.properties
 /[Aa]ssets/[Ss]ceneDependencyCache*
 
 .DS_Store
+
+# Blender backup files
+*.blend1
+*.blend2

@@ -66,3 +66,4 @@ Cinemachine 3 moves the camera. The `Dolly Spline` object is a closed spline wit
 | `Assets/Materials` | Shared materials                                                        |
 | `Assets/Animation` | The `camera_anim` clip (empty) and the `MainCamera` Animator controller |
 | `Assets/Settings`  | URP pipeline assets for PC and mobile, plus the volume profiles         |
+| `Blender`          | One `.blend` source file per object, with the textures it uses (Blender 5.1) |
