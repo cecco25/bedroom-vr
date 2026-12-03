@@ -2,7 +2,9 @@
 
 A 3D recreation of a small bedroom, modelled in Blender and assembled in Unity. It is the project for the [Laboratorio di Realtà Virtuale e Realtà Aumentata I](https://www.damianoperri.it/courses/VirtualReality/2025-2026/) course (A.A. 2025-2026, Dr. Damiano Perri). The course asks for a 3D scene recreated with Blender and Unity, and this one is based on the photo below.
 
-![Reference photo of the bedroom](reference.webp)
+<p align="center">
+  <img src="reference.webp" alt="Reference photo of the bedroom" width="400">
+</p>
 
 The scene contains the room and the furniture from the photo: the blue daybed with its pillows and bedcloth, the gaming chair, the ficus, the round wall light, the floor lamp, the shelf and bookshelf, both carpets, and the desk in the foreground with headphones, a laptop and a glass of water. Each object was modelled in Blender, exported as FBX, and textured in Unity with URP materials. The lighting is baked, and a Cinemachine camera moves around the room on a loop.
 
